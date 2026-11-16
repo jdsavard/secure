@@ -141,7 +141,23 @@ lang: fr
         </div>
         <h3><a href="{{ post.url | relative_url }}"><span data-lang="en">{{ post.title_en | default: post.title }}</span><span data-lang="fr">{{ post.title_fr | default: post.title }}</span></a></h3>
         <p><span data-lang="en">{{ post.excerpt_en | default: post.excerpt | strip_html | truncate: 120 }}</span><span data-lang="fr">{{ post.excerpt_fr | default: post.excerpt | strip_html | truncate: 120 }}</span></p>
-        <div class="news-date">{{ post.date | date: "%d %B %Y" }}</div>
+        {% assign french_day = post.date | date: "%d" | remove_first: "0" %}
+        {% assign french_month_number = post.date | date: "%m" %}
+        {% case french_month_number %}
+          {% when "01" %}{% assign french_month = "janvier" %}
+          {% when "02" %}{% assign french_month = "février" %}
+          {% when "03" %}{% assign french_month = "mars" %}
+          {% when "04" %}{% assign french_month = "avril" %}
+          {% when "05" %}{% assign french_month = "mai" %}
+          {% when "06" %}{% assign french_month = "juin" %}
+          {% when "07" %}{% assign french_month = "juillet" %}
+          {% when "08" %}{% assign french_month = "août" %}
+          {% when "09" %}{% assign french_month = "septembre" %}
+          {% when "10" %}{% assign french_month = "octobre" %}
+          {% when "11" %}{% assign french_month = "novembre" %}
+          {% when "12" %}{% assign french_month = "décembre" %}
+        {% endcase %}
+        <div class="news-date"><span data-lang="en">{{ post.date | date: "%d %B %Y" }}</span><span data-lang="fr">{{ french_day }} {{ french_month }} {{ post.date | date: "%Y" }}</span></div>
       </div>
     </article>
     {% endfor %}
