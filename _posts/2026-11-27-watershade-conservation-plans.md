@@ -11,8 +11,8 @@ categorie_en: "Conservation"
 projet: "WaterShade"
 auteur_fr: "CGBVRR"
 auteur_en: "RRWMC"
-excerpt_fr: "WaterShade a mis à jour cinq plans de conservation et en a créé cinq nouveaux afin de mieux protéger les refuges d’eau froide du bassin versant de la Restigouche."
-excerpt_en: "WaterShade updated five conservation plans and created five new ones to strengthen protection of cold-water refuges across the Restigouche watershed."
+excerpt_fr: "WaterShade a mis à jour cinq plans de conservation et en a créé cinq nouveaux afin de mieux protéger les refuges d’eau froide du côté néo-brunswickois du bassin versant de la Restigouche."
+excerpt_en: "WaterShade updated five conservation plans and created five new ones to strengthen protection of cold-water refuges on the New Brunswick side of the Restigouche watershed."
 body_fr: |
   <figure class="news-article-image">
     <img src="/assets/img/news-watershade-oxford-brook-2026.jpg" alt="Vue aérienne de la confluence du ruisseau Oxford et de la rivière Northwest Upsalquitch.">
@@ -24,7 +24,7 @@ body_fr: |
     <p>Ce travail est réalisé avec l’appui de la Fondation pour la conservation du saumon atlantique.</p>
   </div>
 
-  Le projet WaterShade a franchi une étape importante en 2026 avec la mise à jour de cinq plans de conservation et la création de cinq nouveaux plans de protection pour des refuges d’eau froide du bassin versant de la Restigouche.
+  Le projet WaterShade a franchi une étape importante en 2026 avec la mise à jour de cinq plans de conservation et la création de cinq nouveaux plans de protection pour des refuges d’eau froide du côté néo-brunswickois du bassin versant de la Restigouche.
 
   ## Dix plans pour orienter la conservation
 
@@ -38,7 +38,7 @@ body_fr: |
 
   ## Un suivi qui se poursuit
 
-  Cette année, 16 sous-bassins versants ont fait l’objet d’un suivi thermique et hydrologique. Les données recueillies éclairent la dynamique thermique en indiquant leur sensibilité à l’air ambiant ou leur résilience relative aux écoulements souterrains ou de surface. Ces données continuent d’être analysées et intégrées aux plans de conservation afin d’appuyer les décisions à long terme, en étroite collaboration avec les entreprises forestières et le ministère des Ressources naturelles.
+  Cette année, 16 sous-bassins versants ont fait l’objet d’un suivi thermique et hydrologique. Les données recueillies éclairent la dynamique thermique en indiquant leur sensibilité à l’air ambiant ou leur résilience relative aux écoulements souterrains ou de surface. Ces données continuent d’être analysées et intégrées aux plans de conservation afin d’appuyer les décisions à long terme, en étroite collaboration avec les entreprises forestières et le ministère des Ressources naturelles du Nouveau-Brunswick.
 
   Des propositions d’aires protégées ont également été transmises en 2026. Le CGBVRR et ses partenaires prévoient recevoir des nouvelles à leur sujet en février 2027.
 body_en: |
@@ -52,7 +52,7 @@ body_en: |
     <p>This work is supported by the Foundation for Conservation of Atlantic Salmon.</p>
   </div>
 
-  WaterShade reached an important milestone in 2026 by updating five conservation plans and creating five new protection plans for cold-water refuges in the Restigouche watershed.
+  WaterShade reached an important milestone in 2026 by updating five conservation plans and creating five new protection plans for cold-water refuges on the New Brunswick side of the Restigouche watershed.
 
   ## Ten plans to guide conservation
 
@@ -66,7 +66,7 @@ body_en: |
 
   ## Monitoring continues
 
-  This year, 16 sub-watersheds received thermal and hydrological monitoring. The data collected shed light on thermal dynamics by indicating sensitivity to ambient air temperature or relative resilience to groundwater or surface flows. These data continue to be analyzed and incorporated into conservation plans to support long-term decisions, in close collaboration with forestry companies and the Department of Natural Resources.
+  This year, 16 sub-watersheds received thermal and hydrological monitoring. The data collected shed light on thermal dynamics by indicating sensitivity to ambient air temperature or relative resilience to groundwater or surface flows. These data continue to be analyzed and incorporated into conservation plans to support long-term decisions, in close collaboration with forestry companies and the New Brunswick Department of Natural Resources.
 
   Protected-area proposals were also submitted in 2026. The RRWMC and its partners expect an update on these proposals in February 2027.
 ---
