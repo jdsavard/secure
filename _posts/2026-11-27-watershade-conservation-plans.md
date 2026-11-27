@@ -34,11 +34,11 @@ body_fr: |
 
   ## Des recommandations adaptées au territoire
 
-  Les recommandations issues des plans portent notamment sur la protection des têtes de bassin et des secteurs thermiquement sensibles, le maintien de bandes riveraines ombragées, la protection des portions les plus froides du réseau hydrographique et l’ajustement des pratiques forestières dans les zones prioritaires. Elles proposent aussi de poursuivre le suivi thermique et de l’habitat, de prioriser le reboisement riverain lorsque nécessaire et de préciser les secteurs à protéger à l’aide de modèles à l’échelle des bassins versants.
+  Les recommandations issues des plans portent notamment sur la protection des têtes de bassin et des secteurs thermiquement sensibles, le maintien de bandes riveraines ombragées, la protection des portions les plus froides du réseau hydrographique et l’ajustement des pratiques forestières dans les zones prioritaires. Elles proposent aussi de poursuivre le suivi thermique et de l’habitat, de prioriser le reboisement riverain lorsque nécessaire et de préciser les secteurs à protéger à l’aide de modèles à l’échelle des sous-bassins versants.
 
   ## Un suivi qui se poursuit
 
-  Cette année, 16 sous-bassins versants ont fait l’objet d’un suivi thermique et hydrologique. Les données recueillies continuent d’être analysées et intégrées aux plans de conservation afin d’appuyer les décisions à long terme.
+  Cette année, 16 sous-bassins versants ont fait l’objet d’un suivi thermique et hydrologique. Les données recueillies éclairent la dynamique thermique en indiquant leur sensibilité à l’air ambiant ou leur résilience relative aux écoulements souterrains ou de surface. Ces données continuent d’être analysées et intégrées aux plans de conservation afin d’appuyer les décisions à long terme, en étroite collaboration avec les entreprises forestières et le ministère des Ressources naturelles.
 
   Des propositions d’aires protégées ont également été transmises en 2026. Le CGBVRR et ses partenaires prévoient recevoir des nouvelles à leur sujet en février 2027.
 body_en: |
@@ -62,11 +62,11 @@ body_en: |
 
   ## Recommendations tailored to the territory
 
-  The plans recommend protecting headwaters and thermally sensitive areas, maintaining shaded riparian buffers, protecting the coldest portions of the river network and adjusting forestry practices in priority areas. They also call for continued thermal and habitat monitoring, prioritized riparian reforestation where needed and watershed-scale modelling to refine the areas requiring protection.
+  The plans recommend protecting headwaters and thermally sensitive areas, maintaining shaded riparian buffers, protecting the coldest portions of the river network and adjusting forestry practices in priority areas. They also call for continued thermal and habitat monitoring, prioritized riparian reforestation where needed and modelling at the sub-watershed scale to refine the areas requiring protection.
 
   ## Monitoring continues
 
-  This year, 16 sub-watersheds received thermal and hydrological monitoring. The data collected continue to be analyzed and incorporated into conservation plans to support long-term decisions.
+  This year, 16 sub-watersheds received thermal and hydrological monitoring. The data collected shed light on thermal dynamics by indicating sensitivity to ambient air temperature or relative resilience to groundwater or surface flows. These data continue to be analyzed and incorporated into conservation plans to support long-term decisions, in close collaboration with forestry companies and the Department of Natural Resources.
 
   Protected-area proposals were also submitted in 2026. The RRWMC and its partners expect an update on these proposals in February 2027.
 ---
