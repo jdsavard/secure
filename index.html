@@ -125,7 +125,7 @@ lang: fr
     <a href="/news/" class="btn-text"><span data-lang="en">All news →</span><span data-lang="fr">Toutes les nouvelles →</span></a>
   </div>
   <div class="news-grid">
-    {% assign posts = site.posts | limit: 4 %}
+    {% assign posts = site.posts | slice: 0, 2 %}
     {% for post in posts %}
     <article class="news-card">
       {% if post.image %}
